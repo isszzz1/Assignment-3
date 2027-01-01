@@ -112,6 +112,8 @@ Seeing how a complete system like AeroPod is developed from the ground up also s
 
 As a first-year Computer Science student specialising in Computer Networks and Security, I believe these lessons will guide me over the next four years as I strengthen my foundation in systems programming, secure coding and hands-on projects to become a well-rounded technology professional.
 
+I would also like to express my sincere appreciation to **Mr. Eric Low** for sharing his invaluable insights and real-world experience, and to the interns — **Mohamed Ali Abouelela**, **Ma Liwei** and **Tan Bing Yan** — for showing us how the AeroPod system was built in practice. A heartfelt thank you to my lecturer for the guidance throughout the course, and to my group members for their dedication and collaboration in completing this report.
+
 ---
 
 ## 🧠 Group Learning Outcomes
